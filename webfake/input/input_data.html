@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Input Data Sensitif</title>
+    </head>
+<body>
+    <div id="loadingIndicator">Memuat otentikasi...</div>
+    <div id="messageBox" class="hidden"></div>
+    
+    <h1>Formulir Data Sensitif (Simulasi Phishing)</h1>
+    
+    <form id="dataForm" method="POST" action="/dummy-endpoint">
+        <label for="card">Nomor Kartu Kredit:</label>
+        <input type="text" id="card" name="card" required><br><br>
+        
+        <label for="socmed_pass">Password Medsos:</label>
+        <input type="password" id="socmed_pass" name="socmed_pass" required><br><br>
+        
+        <button type="submit" id="dataSubmitBtn">Kirim Data Sensitif</button>
+    </form>
+
+    <h2>Riwayat Data yang Terkirim (Khusus Anda)</h2>
+    <div id="userSubmissionLog"></div>
+
+    <script type="module" src="input_data.js"></script>
+</body>
+</html>
